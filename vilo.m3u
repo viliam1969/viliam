@@ -146,13 +146,13 @@ http://antik.streaming.tivio.studio/channels/HC7JIqyyvQMl0mnqbbnI/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?thumbnail=11131" tvg-id="Canal+.Action.cz" group-title="Filmové" tvg-country="CZ",CANAL+ ACTION
 http://185.188.188.237:5000/live/canalaction/playlist.m3u8
 #EXTINF:-1 tvg-logo="" tvg-id="" group-title="Filmové" tvg-country="CZ",CANAL+
-http://81.201.55.198:8001/1:0:19:334C:C93:3:EB0000:0:0:0:
+http://178.143.8.242:8001/1:0:19:334C:C93:3:EB0000:0:0:0:
 #EXTINF:-1 tvg-logo="" tvg-id="" group-title="Filmové" tvg-country="CZ",CANAL+ DRAMA
-http://81.201.55.198:8001/1:0:19:3cfa:C95:3:EB0000:0:0:0:
+http://178.143.8.242:8001/1:0:19:3cfa:C95:3:EB0000:0:0:0:
 #EXTINF:-1 tvg-logo="" tvg-id="" group-title="Filmové" tvg-country="CZ",CANAL+ CRIME
-http://81.201.55.198:8001/1:0:19:52B3:C99:3:EB0000:0:0:0:
+http://178.143.8.242:8001/1:0:19:52B3:C99:3:EB0000:0:0:0:
 #EXTINF:-1 tvg-logo="" tvg-id="" group-title="Filmové" tvg-country="CZ",CANAL+ CLASSICS
-http://81.201.55.198:8001/1:0:19:1F53:CA1:3:EB0000:0:0:0:
+http://178.143.8.242:8001/1:0:19:1F53:CA1:3:EB0000:0:0:0:
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/travelchannel.png" tvg-id="Travel.Channel.cz" group-title="Dokumentárne" tvg-country="CZ",Travel channel
 http://88.212.15.30:80/live/test_travel_channel_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/travelxp.png" tvg-id="Travelxp.HD.cz" group-title="Dokumentárne" tvg-country="CZ",Travel XP
@@ -190,7 +190,7 @@ http://88.212.15.30:80/live/test_discovery_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/investigationdiscovery.png" tvg-id="ID.cz" group-title="Dokumentárne" tvg-country="CZ",ID Xtra
 http://88.212.15.30:80/live/test_id_hevc_atktv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?thumbnail=12603" tvg-id="Viasat.True.Crime.cz" group-title="Dokumentárne" tvg-country="CZ",Viasat True Crime
-http://81.201.55.198:8001/1:0:16:36F3:C8C:3:EB0000:0:0:0:
+http://178.143.8.242:8001/1:0:16:36F3:C8C:3:EB0000:0:0:0:
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/natgeohdcz.png" tvg-id="National.Geographic.HD.cz" group-title="Dokumentárne" tvg-country="CZ",National Geographic HD
 http://88.212.15.30:80/live/test_ngc/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/natgeowildhdcz.png" tvg-id="National.Geographic.Wild.cz" group-title="Dokumentárne" tvg-country="CZ",National Geographic Wild
@@ -225,7 +225,7 @@ http://88.212.15.30:80/live/test_parpika_tv_sd_hevc/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 https://dash3.antik.sk/stream/hisi_food_network/playlist_cbcs.mpd
 #EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/cz/mnamtv.png" tvg-id="Mňam.TV.cz" group-title="Varenie" tvg-country="CZ",Mňam TV
-http://31.43.191.125:8080/restream/restream/2205
+http://217.75.211.255:4022/udp/239.250.1.131:1234
 #EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?thumbnail=12275" tvg-id="Kitchen.cz" group-title="Varenie" tvg-country="ENG",KITCHEN TV
 http://88.212.15.30:80/live/test_kitchen_tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="" tvg-id="" group-title="Varenie" tvg-country="PL",CANAL+ KUCHNIA
@@ -253,8 +253,6 @@ http://88.212.15.30:80/live/test_rik/playlist.m3u8
 http://88.212.15.30:80/live/test_duck_tv_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fd/Duck_TV_Plus.svg" tvg-id="ducktv.plus.cz" group-title="Detské" tvg-country="CZ",DuckTV plus
 https://dash2.antik.sk/live/test_duck_plus/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/9XPDcTBT/tom-jerry.png" tvg-id="Tom&Jerry" tvg-id="Tom&Jerry" group-title="Detské" tvg-country="CZ",Tom & Jerry
-https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?thumbnail=8954" tvg-id="Cartoonito.cz" group-title="Detské" tvg-country="CZ",CARTOONITO
 http://88.212.15.30:80/live/test_boomerang_tizen/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/cartoonnetwork.png" tvg-id="Cartoon.Network.cz" group-title="Detské" tvg-country="CZ",Cartoon Network
@@ -290,7 +288,7 @@ https://gto2000-sportoutdoortv-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/outdoorchannel.png" tvg-id="Outdoor.Channel.cz" group-title="Dokumentárne" tvg-country="ENG",OUTDOOR CHANNEL
 http://byxeqgvr.megatv.fun/iptv/5KLVA2TCEWQTMK/119/mpegts
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/nauticalhd.png" tvg-id="Nautical.Channel.cz" group-title="Dokumentárne" tvg-country="ENG",NAUTICAL CHANNEL
-http://81.201.55.198:8001/1:0:19:1BFD:C88:3:EB0000:0:0:0:
+http://178.143.8.242:8001/1:0:19:1BFD:C88:3:EB0000:0:0:0:
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/d/d9/Wonder_TV_%282020-.n.v.%29.png/revision/latest?cb=20231124135730" tvg-id="Wonder.uk@SD" group-title="Dokumentárne" tvg-country="ENG",Wonder
 https://wonder-samsung-uk.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/MovieSphere_2020_logo.jpg/revision/latest?cb=20250814094924" tvg-id="MovieSphere.us@UK" group-title="Filmové" tvg-country="ENG",Moviesphere
@@ -307,16 +305,12 @@ http://88.212.15.30:80/live/test_tvp_polonia/playlist.m3u8
 https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/tvn.png" tvg-id="TVN.cz" group-title="Filmové" tvg-country="PL",TVN
 http://bl2.provds.pw/~201c530646afaf2b318ce39031c622e319c/54723/hls/pl.m3u8
-#EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/tv4.png" tvg-id="TV4.cz" group-title="Filmové" tvg-country="PL",TV4
-http://bl2.provds.pw/~201c530646afaf2b318ce39031c622e319c/43619/hls/pl.m3u8
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/tvpuls.png" tvg-id="TV.Puls.cz" group-title="Filmové" tvg-country="PL",TV PULS
 https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/tvn7.png" tvg-id="TVN7.cz" group-title="Filmové" tvg-country="PL",TVN7
 http://bl2.provds.pw/~201c530646afaf2b318ce39031c622e319c/38462/hls/pl.m3u8
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/tvpuls2.png" tvg-id="TV.Puls2.cz" group-title="Filmové" tvg-country="PL",TV PULS2
 https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
-#EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/tv6.png" tvg-id="TV6.cz" group-title="Filmové" tvg-country="PL",TV6
-http://bl2.provds.pw/~201c530646afaf2b318ce39031c622e319c/69885/hls/pl.m3u8
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/superpolsat.png" tvg-id="Super.Polsat.cz" group-title="Filmové" tvg-country="PL",Super Polsat
 http://46.149.222.219:18002/superpolsathd
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/tvphistoria.png" tvg-id="TVP.Historia.cz" group-title="Dokumentárne" tvg-country="PL",TVP Historia
@@ -349,20 +343,8 @@ http://88.212.15.30:80/live/test_uatv/playlist.m3u8
 https://dash4.antik.sk/live/test_espresso/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?thumbnail=11736" tvg-id="Current.time.cz" group-title="Iné" tvg-country="UA",Current Time
 https://dash3.antik.sk/live/test_current_time_atktv/playlist.m3u8
-#EXTINF:-1 tvg-logo="" tvg-id="" group-title="Iné" tvg-country="UA",Svoboda
-http://88.212.15.30:80/live/svoboda/index.m3u8
 #EXTINF:-1 tvg-logo="https://bbcfirst.ca/wp-content/uploads/2021/02/BBC-First-BlackBoxLogo-copy.png" tvg-id="BBC.First.cz" group-title="Filmové" tvg-country="ENG",BBC FIRST
 http://88.212.15.30:80/live/bbc_first/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pipelka/picons/refs/heads/master/picons/itv1.png" tvg-id="ITV1.cz" group-title="Filmové" tvg-country="ENG",ITV1
-http://176.65.153.4:4004/play/a07n/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pipelka/picons/refs/heads/master/picons/itv2.png" tvg-id="ITV2.cz" group-title="Filmové" tvg-country="ENG",ITV2
-http://176.65.153.4:4004/play/a07l/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pipelka/picons/refs/heads/master/picons/itv3.png" tvg-id="ITV3.cz" group-title="Filmové" tvg-country="ENG",ITV3
-http://176.65.153.4:4004/play/a07o/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pipelka/picons/refs/heads/master/picons/itv4.png" tvg-id="ITV4.cz" group-title="Filmové" tvg-country="ENG",ITV4
-http://176.65.153.4:4004/play/a07j/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/pipelka/picons/refs/heads/master/picons/bbctwo.png" tvg-id="BBC.Two.cz" group-title="Filmové" tvg-country="ENG",BBC Two
-http://176.65.153.4:4001/play/a08f/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/iSVnzR1.png" tvg-id="24HourFreeMovies.u" group-title="Filmové" tvg-country="USA",24HourFreeMovies
 https://d1j2u714xk898n.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/STIRR-MuxIP-24HourFreeMovies/145.m3u8
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/automotorsport.png" tvg-id="Auto.Motor.Sport.cz" group-title="Športové" tvg-country="CZ",Auto Motor Sport Channel
@@ -391,46 +373,20 @@ http://185.188.188.237:5000/live/novasport3/playlist.m3u8
 http://185.188.188.237:5000/live/novasport4/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://img.telkac.zoznam.sk/data/images/channel/2024/10/04/image_new_231.thumb.png" tvg-id="Nova.Sport.5.cz" group-title="Športové" tvg-country="CZ",Nova sport 5
 http://185.188.188.237:5000/live/novasport5/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://img.telkac.zoznam.sk/data/images/channel/2024/10/04/image_new_233.thumb.png" tvg-id="Nova.Sport.6.cz" group-title="Športové" tvg-country="CZ",Nova sport 6
-http://193.33.39.108:8088/novasport6/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?thumbnail=12661" tvg-id="Prima.SPORT.cz" group-title="Športové" tvg-country="CZ",Prima SPORT
-http://217.75.211.255:4022/udp/239.250.1.102:1234
-#EXTINF:-1 tvg-logo="" tvg-id="" group-title="Športové" tvg-country="?",wsport
+http://178.143.8.242:8001/1:0:19:3D02:C95:3:EB0000:0:0:0:
+#EXTINF:-1 tvg-logo="" tvg-id="" group-title="Športové" tvg-country="ENG",wsport
 http://88.212.7.14/live/wsport_atk/index.m3u8
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/fastandfunbox.png" tvg-id="Fast&amp;Funbox.HD.cz" group-title="Športové" tvg-country="ENG",Fast and FunBox
 http://88.212.15.30:80/live/test_fast_and_funbox_medium_atk/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?aid=12678" tvg-id="Arena.Sport.1.cz" group-title="Športové" tvg-country="CZ",Kanal1 Sport
-http://88.212.15.30:80/live/test_arenasport/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?aid=12679" tvg-id="Arena.Sport.2.cz" group-title="Športové" tvg-country="CZ",Kanal1 XTRA
-http://88.212.15.30:80/live/test_arenasport_dva/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/eurosport1.png" tvg-id="Eurosport.1.cz" group-title="Športové" tvg-country="CZ",Eurosport 1
 http://185.188.188.237:5000/live/eurosport/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/eurosport2.png" tvg-id="Eurosport.2.cz" group-title="Športové" tvg-country="CZ",Eurosport 2
 http://185.188.188.237:5000/live/eurosport2/playlist.m3u8
 #EXTINF:-1 tvg-logo="" tvg-id="" group-title="Športové" tvg-country="CZ",Eurosport4K
 http://88.212.15.30:80/live/esp_4k_atk/playlist.m3u8
-#EXTINF:-1 tvg-logo="" tvg-id="" group-title="Športové" tvg-country="PL",Canal+ Sport
-http://57.129.96.133:888/stream/92/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?thumbnail=11133" tvg-id="Canal.plus.Sport.2.cz" group-title="Športové" tvg-country="CZ",Canal+ Sport 2
 http://185.188.188.237:5000/live/canalsport2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?thumbnail=11134" tvg-id="Canal.plus.Sport.3.cz" group-title="Športové" tvg-country="SK",Canal+ Sport 3
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?thumbnail=11135" tvg-id="Canal.plus.Sport.4.cz" group-title="Športové" tvg-country="SK",Canal+ Sport 4
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport4/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?thumbnail=11136" tvg-id="Canal.plus.Sport.5.cz" group-title="Športové" tvg-country="SK",Canal+ Sport 5
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?thumbnail=11137" tvg-id="Canal.plus.Sport.6.cz" group-title="Športové" tvg-country="SK",Canal+ Sport 6 
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?thumbnail=11138" tvg-id="Canal.plus.Sport.7.cz" group-title="Športové" tvg-country="SK",Canal+ Sport 7
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?thumbnail=11060" tvg-id="Canal.plus.Sport.8.cz" group-title="Športové" tvg-country="SK",Canal+ Sport 8
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-logo="http://sms.cz/kategorie/televize/bmp/loga/velka/oneplay_sport1.png" tvg-id="Oneplay.Sport.1.cz" group-title="Športové" tvg-country="CZ",Oneplay Sport 1
-http://45.129.141.180:9981/stream/channelid/177253733?profile=pass
-#EXTINF:-1 tvg-logo="http://sms.cz/kategorie/televize/bmp/loga/velka/oneplay_sport2.png" tvg-id="Oneplay.Sport.2.cz" group-title="Športové" tvg-country="CZ",Oneplay Sport 2
-http://45.129.141.180:9981/stream/channelid/1716506983?profile=pass
-#EXTINF:-1 tvg-logo="http://sms.cz/kategorie/televize/bmp/loga/velka/oneplay_sport3.png" tvg-id="Oneplay.Sport.3.cz" group-title="Športové" tvg-country="CZ",Oneplay Sport 3
-http://45.129.141.180:9981/stream/channelid/1597775099?profile=pass
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/premiersport.png" tvg-id="PREMIER.SPORT.1.cz" group-title="Športové" tvg-country="CZ",PREMIER SPORT 1
 http://185.188.188.237:5000/live/premiersport/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.xbmc-kodi.cz/attachment.php?thumbnail=10835" tvg-id="PREMIER.SPORT.2.SK.cz" group-title="Športové" tvg-country="SK",PREMIER SPORT 2
@@ -447,8 +403,6 @@ http://45.129.141.180:9981/stream/channelid/1061151849?profile=pass
 http://88.212.15.30:80/live/test_golf_channel/playlist.m3u8
 #EXTINF:-1 tvg-logo="" tvg-id="" group-title="Športové" tvg-country="ENG",Sky Sports Action
 http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
-#EXTINF:-1 tvg-logo="" tvg-id="" group-title="Športové" tvg-country="ENG",Sky Sports Premier ligue
-http://46.244.99.71:8181/stream/67/index.m3u8
 #EXTINF:-1 tvg-logo="" tvg-id="" group-title="Športové" tvg-country="ENG",GTTV
 https://stream.ostv.sk/GTTV/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/736x/bd/ab/68/bdab6851e7bb4bee055f6d6f55900de2.jpg" tvg-id="FIFA+.cz" group-title="Športové" tvg-country="ENG",FIFA+
@@ -503,8 +457,6 @@ http://217.75.211.255:4022/udp/239.250.6.61:1234
 http://217.75.211.255:4022/udp/239.250.6.82:1234
 #EXTINF:-1 tvg-logo="" tvg-id="" group-title="Regionálne" tvg-country="CZ",ZAK
 http://217.75.211.255:4022/udp/239.250.6.83:1234
-#EXTINF:-1 tvg-logo="" tvg-id="" group-title="Regionálne" tvg-country="CZ",JTV
-http://217.75.211.255:4022/udp/239.250.5.81:1234
 #EXTINF:-1 tvg-logo="https://marhycz.github.io/picons/640/polar.png" tvg-id="POLAR.cz" group-title="Iné" tvg-country="CZ",TV POLAR
 https://stream.polar.cz/polar/polarlive-1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upcsource.upc.sk/public/tv_station_logos/1748255496.png" tvg-id="A11.cz" group-title="Regionálne" tvg-country="CZ",A11
@@ -619,28 +571,14 @@ http://bl2.provds.pw/~201c530646afaf2b318ce39031c622e319c/141513/hls/pl.m3u8
 http://88.212.15.30:80/live/test_orf_zwei_tizen/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://logowik.com/content/uploads/images/orf-iii-kultur-und-information5549.logowik.com.webp" tvg-id="ORF3.cz" group-title="Iné" tvg-country="A",ORF3
 http://bl2.provds.pw/~201c530646afaf2b318ce39031c622e319c/141531/hls/pl.m3u8
-#EXTINF:0,VOYO1
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc1/live_fullhd?offsetSeconds=0
-#EXTINF:0,VOYO2
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc2/live_fullhd?offsetSeconds=0
-#EXTINF:0,VOYO3
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc3/live_fullhd?offsetSeconds=0
-#EXTINF:0,VOYO4
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc4/live_fullhd?offsetSeconds=0
-#EXTINF:0,VOYO5
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc5/live_fullhd?offsetSeconds=0
-#EXTINF:0,VOYO6
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc6/live_fullhd?offsetSeconds=0
-#EXTINF:0,VOYO7
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc7/live_fullhd?offsetSeconds=0
-#EXTINF:0,VOYO8
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc8/live_fullhd?offsetSeconds=0
-#EXTINF:0,VOYO9
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc9/live_fullhd?offsetSeconds=0
-#EXTINF:0,VOYO10
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc10/live_fullhd?offsetSeconds=0
-#EXTINF:0,VOYO11
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc11/live_fullhd?offsetSeconds=0
+#EXTINF:0,Ski areál Olšovka ČR
+http://217.75.211.255:4022/udp/239.250.6.47:1234
+#EXTINF:0,?
+http://217.75.211.255:4022/udp/239.250.0.2:1234
+#EXTINF:0,?
+http://217.75.211.255:4022/udp/239.250.0.4:1234
+#EXTINF:0,?
+http://217.75.211.255:4022/udp/239.250.0.5:1234
 #EXTINF:29,JASNA BIELA PUT
 https://stream.profi-net.sk/tmr/STREAM3.stream/chunklist_w1917403866.m3u8
 #EXTINF:31,JASNA ZAHRADKY
